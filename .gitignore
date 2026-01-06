@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.db-journal
+*.sqlite-journal
+# Local databases (do not commit)
+pb.db
+*.db
+*.sqlite
+*.sqlite3
